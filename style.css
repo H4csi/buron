@@ -1,0 +1,170 @@
+/* Reset CSS Sederhana */
+body, h1, h2, h3, p, ul, figure {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f0f2f5; /* Latar belakang abu-abu muda */
+    color: #1c1e21;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header & Navigasi */
+header {
+    background-color: #ffffff;
+    padding: 15px 0;
+    border-bottom: 1px solid #dddfe2;
+}
+
+.logo {
+    font-size: 2.5em;
+    color: #1877f2; /* Biru ala media sosial/berita */
+    font-weight: bold;
+}
+
+nav {
+    background-color: #333;
+}
+
+nav ul {
+    list-style: none;
+    overflow: hidden;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #c00000; /* Merah darurat saat aktif/hover */
+}
+
+/* Konten Utama */
+.main-content {
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+article {
+    flex: 3; /* Artikel lebih lebar */
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.breaking-tag {
+    background-color: #c00000; /* Merah darurat */
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+article h1 {
+    font-size: 2.2em;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+figure {
+    margin-bottom: 20px;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 5px;
+    font-style: italic;
+    text-align: center;
+}
+
+.article-body p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+/* Sidebar (Paling Dicari) */
+aside {
+    flex: 1; /* Sidebar lebih sempit */
+}
+
+aside h2 {
+    font-size: 1.5em;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.wanted-box {
+    background-color: #ffffff;
+    border: 3px solid #c00000; /* Border merah tebal */
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.wanted-box img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.wanted-box h3 {
+    font-size: 1.4em;
+    margin-bottom: 15px;
+}
+
+.wanted-box ul {
+    list-style: none;
+    text-align: left;
+}
+
+.wanted-box ul li {
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+.danger-text {
+    color: #c00000;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
